@@ -1,0 +1,24 @@
+# Toolchain (hundreds of MB, download separately)
+toolchain/
+
+# Build outputs
+build/
+fatimg/
+isodir/
+_frames/
+zig-out/
+.zig-cache/
+
+# Generated disk images
+*.flp
+*.iso
+*.img
+*.vmdk
+*.obj
+*.COM
+
+# Scratch files
+_extract*
+t.obj*
+serial.log
+*.bak-*
